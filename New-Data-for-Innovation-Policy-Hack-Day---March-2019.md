@@ -21,3 +21,14 @@ The tutorial notebooks can be opened directly in Google Colab here:
 - 📄[Text preprocessing and word embeddings](https://colab.research.google.com/github/nestauk/im_tutorials/blob/master/notebooks/02_nlp_w2v_tsne_gmm.ipynb)
 
 After opening the tutorials, make sure that you are running Python 3 by going to Runtime ➡️ Change runtime type ➡️ Select Python 3 ➡️ Save
+
+## 3 Hack Session
+
+We have a few hours to hack on a mini project and present any outputs to the group at the end of the day.
+
+**Tips for mini projects**
+- Keep them small and feasible
+- Work with easily available data
+- Focus on producing a single output (anything else is a bonus!)
+
+There is a [template notebook](https://github.com/nestauk/im_tutorials/blob/master/notebooks/00_project_template.ipynb) that can be used to easily start projects with the tools available in this repository. [Open it in Google Colab here](https://colab.research.google.com/github/nestauk/im_tutorials/blob/master/notebooks/00_project_template.ipynb).
