@@ -17,7 +17,7 @@ Here are some steps that will help the day run smoothly and make sure that you c
 ## 2 Tutorials
 
 The tutorial notebooks can be opened directly in Google Colab here:
-- 🕸[Cooccurrence networks and community detection](https://colab.research.google.com/github/nestauk/im_tutorials/blob/master/notebooks/01_gtr_subject_classifier.ipynb)
+- 🕸[Cooccurrence networks and community detection](https://colab.research.google.com/github/nestauk/im_tutorials/blob/master/notebooks/01_cooccurence_networks_gtr.ipynb)
 - 📄[Text preprocessing and word embeddings](https://colab.research.google.com/github/nestauk/im_tutorials/blob/master/notebooks/02_nlp_and_unsupervised_learning.ipynb)
 
 After opening the tutorials, make sure that you are running Python 3 by going to Runtime ➡️ Change runtime type ➡️ Select Python 3 ➡️ Save
