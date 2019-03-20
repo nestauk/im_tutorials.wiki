@@ -5,7 +5,7 @@ Today we will be running tutorials on:
 - Cooccurrence networks and community detection
 - Text preprocessing and word embeddings
 
-These tutorials will be using the Gateway to Research Projects dataset. Information on other datasets that will be available are here.
+These tutorials will be using the Gateway to Research Projects dataset. Information on other datasets that will be available for the rest of the hack day is available here.
 
 ## 1 Preparation
 
