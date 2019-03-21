@@ -1,3 +1,42 @@
+This page contains information on the datasets available for Innovation Mapping tutorials. Each dataset is accompanied by a:
+- short description
+- breakdown of the data fields
+- code snippet to load the dataset
+
+[CORDIS](#CORDIS)
+
+## CORDIS
+
+CORDIS is the European Commission's repository that contains information on research and innovation projects funded by the EU.
+
+#### Projects (H2020, FP7)
+
+`datasets.cordis.h2020_projects()`
+`datasets.cordis.fp7_projects()`
+
+- **`rcn`**
+- **`id`**
+- **`acronym`**
+- **`status`**
+- **`programme`**
+- **`topics`**
+- **`frameworkProgramme`**
+- **`title`**
+- **`startDate`**
+- **`endDate`**
+- **`projectUrl`**
+- **`objective`**
+- **`totalCost`**
+- **`ecMaxContribution`**
+- **`call`**
+- **`fundingScheme`**
+- **`coordinator`**
+- **`coordinatorCountry`**
+- **`participants`**
+- **`participantCountries`**
+- **`subjects`**
+
+
 ## Gateway to Research
 
 ### Projects
