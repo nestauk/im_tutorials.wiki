@@ -9,33 +9,38 @@ This page contains information on the datasets available for Innovation Mapping 
 
 CORDIS is the European Commission's repository that contains information on research and innovation projects funded by the EU.
 
-#### Projects (H2020, FP7)
+#### Projects (H2020, FP7, FP6)
 
 `datasets.cordis.h2020_projects()`
 
 `datasets.cordis.fp7_projects()`
 
-- **`rcn`** 
-- **`id`** (`int`): 
-- **`acronym`**
-- **`status`**
-- **`programme`**
-- **`topics`**
-- **`frameworkProgramme`**
-- **`title`**
-- **`startDate`**
-- **`endDate`**
-- **`projectUrl`**
-- **`objective`**
-- **`totalCost`**
-- **`ecMaxContribution`**
-- **`call`**
-- **`fundingScheme`**
-- **`coordinator`**
-- **`coordinatorCountry`**
-- **`participants`**
-- **`participantCountries`**
-- **`subjects`**
+`datasets.cordis.fp6_projects()`
+
+- **`rcn`** (`int`): CORDIS record number.
+- **`id`** (`int`): Project ID.
+- **`acronym`** (`string`): Abbreviated name for the project.
+- **`status`** (`string`): Indicates status of the project. Can be `SIGNED`, `TERMINATED` or `CLOSED`.
+- **`programme`** (`list of string`): Code for the funding sub-programme.
+- **`topics`** (`string`): Topic of the funding call.
+- **`frameworkProgramme`** (`string`): High level framework programme that project has been funded by.
+- **`title`** (`string`): Title of the project.
+- **`startDate`** (`datetime`): Start date of the project (can be in the future).
+- **`endDate`** (`datetime`): Expected end date of the project.
+- **`startYear`** (`int`): Extracted from `startDate`.
+- **`endYear`** (`int`): Extracted from `endDate`.
+- **`projectUrl`** (`str`): URL for the project website. Doesn't exist for many projects.
+- **`objective`** (`str`): Description of the projects aims and activities.
+- **`totalCost`** (`float`): Total cost of the project.
+- **`ecMaxContribution`** (`float`): Amount of funding contributed by the EC.
+- **`call`** (`str`): The funding call answered by the project.
+- **`fundingScheme`** (`str`): The type of funding scheme used by the award.
+- **`coordinator`** (`str`): The lead organisation on the project.
+- **`coordinatorCountry`** (`str`): The country of the lead organisation.
+- **`participants`** (`list of str`): The other participating organisations.
+- **`participantCountries`** (`list of str`): The countries of other participating organisations.
+- **`organisations`** (`list of str`): All organisations involved in the project (coordindator + participants).
+- **`countries`** (`list of str`): Countries of all organisations.
 
 
 ## Gateway to Research
