@@ -3,7 +3,12 @@ This page contains information on the datasets available for Innovation Mapping 
 - breakdown of the data fields
 - code snippet to load the dataset
 
-[CORDIS](#CORDIS)
+# Data Sources
+
+- [CORDIS](#CORDIS)
+- [Gateway to Research](#Gateway-to-research)
+- [GIS](#GIS)
+- [Meetup](#Meetup)
 
 ## CORDIS
 
@@ -44,13 +49,34 @@ CORDIS is the European Commission's repository that contains information on rese
 
 #### Organizations (H2020, FP7, FP6)
 
-`datasets.cordis.h2020_projects()`
+`datasets.cordis.h2020_organizations()`
 
-`datasets.cordis.fp7_projects()`
+`datasets.cordis.fp7_organizations()`
 
-`datasets.cordis.fp6_projects()`
+`datasets.cordis.fp6_organizations()`
 
 #### Reports (H2020, FP7)
+
+`datasets.cordis.h2020_reports()`
+
+`datasets.cordis.fp7_reports()`
+
+**`projectRcn`**
+**`projectID`**
+**`projectAcronym`**
+**`role`** (`string`): Whether the org was a participant or coordinator.
+**`id`** (`int`): Organization unique ID.
+**`name`**
+**`shortName
+**`activityType
+**`endOfParticipation
+**`ecContribution
+**`country
+**`street
+**`city
+**`postCode
+**`organizationUrl
+**`vatNumber
 
 ## Gateway to Research
 
