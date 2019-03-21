@@ -7,10 +7,10 @@ Today we will be running tutorials on:
 
 These tutorials will be using the Gateway to Research Projects dataset. Information on all datasets available for the hack day is available [here](https://github.com/nestauk/im_tutorials/wiki/Data-Dictionaries).
 
-[1 Preparation](#1-Preparation)
-[2 Tutorials](#2-Tutorials)
-[3 Hack Session](#3-Hack-Session)
-[4 Resources](#4-Resources)
+1. [Preparation](#1-Preparation)
+2. [Tutorials](#2-Tutorials)
+3. [Hack Session](#3-Hack-Session)
+4. [Resources](#4-Resources)
 
 ## 1 Preparation
 
@@ -42,4 +42,4 @@ There is a [template notebook](https://github.com/nestauk/im_tutorials/blob/mast
 
 ### Plotting
 
-- [`bokeh` tutorials](https://mybinder.org/v2/gh/bokeh/bokeh-notebooks/master?filepath=tutorial%2F00%20-%20Introduction%20and%20Setup.ipynb) - Excellent introduction with interactive tutorials for making interactive plots in Python.
+- [`bokeh` Tutorials](https://mybinder.org/v2/gh/bokeh/bokeh-notebooks/master?filepath=tutorial%2F00%20-%20Introduction%20and%20Setup.ipynb) - Excellent introduction with interactive tutorials for making interactive plots in Python.
