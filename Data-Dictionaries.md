@@ -39,11 +39,22 @@ CORDIS is the European Commission's repository that contains information on rese
 - **`coordinatorCountry`** (`str`): The country of the lead organisation.
 - **`participants`** (`list of str`): The other participating organisations.
 - **`participantCountries`** (`list of str`): The countries of other participating organisations.
-- **`organisations`** (`list of str`): All organisations involved in the project (coordindator + participants).
+- **`organizations`** (`list of str`): All organisations involved in the project (coordindator + participants).
 - **`countries`** (`list of str`): Countries of all organisations.
 
+#### Organizations (H2020, FP7, FP6)
+
+`datasets.cordis.h2020_projects()`
+
+`datasets.cordis.fp7_projects()`
+
+`datasets.cordis.fp6_projects()`
+
+#### Reports (H2020, FP7)
 
 ## Gateway to Research
+
+GtR is a database of all research projects funded by UK research councils.
 
 ### Projects
 
@@ -57,3 +68,11 @@ This dataset contains basic information about the content, year and funder of a 
 - **`research_subjects`** `(list of strings)`: A list of project research subjects. There are 82 subjects.
 - **`abstract_texts`** `(string)`: Full text of abstract that describes the project.
 - **`funder_name`** `(string)`: Acronym of funder. Includes AHRC, BBSRC, EPSRC, ESRC, MRC, NC3Rs, NERC and STFC.
+
+## GIS
+
+### Countries Basic Information
+
+## Meetup
+
+### Meetup Groups
