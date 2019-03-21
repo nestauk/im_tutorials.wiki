@@ -12,10 +12,11 @@ CORDIS is the European Commission's repository that contains information on rese
 #### Projects (H2020, FP7)
 
 `datasets.cordis.h2020_projects()`
+
 `datasets.cordis.fp7_projects()`
 
-- **`rcn`**
-- **`id`**
+- **`rcn`** 
+- **`id`** `(int)`: 
 - **`acronym`**
 - **`status`**
 - **`programme`**
