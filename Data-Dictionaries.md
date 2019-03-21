@@ -16,7 +16,7 @@ CORDIS is the European Commission's repository that contains information on rese
 `datasets.cordis.fp7_projects()`
 
 - **`rcn`** 
-- **`id`** `(int)`: 
+- **`id`** (`int`): 
 - **`acronym`**
 - **`status`**
 - **`programme`**
