@@ -6,7 +6,9 @@ This page contains information on the datasets available for Innovation Mapping 
 # Data Sources
 
 - [CORDIS](#CORDIS)
-  - [CORDIS Organizations (H2020, FP7, FP6)](#CORDIS-Organizations-H2020-FP7-FP6)
+  - [CORDIS Projects H2020 FP7 FP6](CORDIS-Projects-H2020-FP7-FP6)
+  - [CORDIS Organizations H2020, FP7, FP6](#CORDIS-Organizations-H2020-FP7-FP6)
+  - [CORDIS Reports H2020 FP7](#CORDIS-Reports-H2020-FP7)
 - [Gateway to Research](#Gateway-to-research)
 - [GIS](#GIS)
 - [Meetup](#Meetup)
@@ -15,7 +17,7 @@ This page contains information on the datasets available for Innovation Mapping 
 
 CORDIS is the European Commission's repository that contains information on research and innovation projects funded by the EU.
 
-#### Projects (H2020, FP7, FP6)
+#### CORDIS Projects H2020 FP7 FP6
 
 `datasets.cordis.h2020_projects()`
 
@@ -64,8 +66,8 @@ Each row represents an organization's involvement in a project. The organization
 - **`role`** (`string`): Whether the org was a participant or coordinator.
 - **`id`** (`int`): Organization's unique ID.
 - **`name`** (`string`): Organization's name.
-- **`shortName (`string`): Abbreviated name of organization.
-- **`activityType (`string`): Activity type code (corresponds to `activityType` in the CORDIS Activity Type reference table). 
+- **`shortName`** (`string`): Abbreviated name of organization.
+- **`activityType`** (`string`): Activity type code (corresponds to `activityType` in the CORDIS Activity Type reference table). 
 - **`endOfParticipation`** (`datetime`): Date of organization's last day of involvement on the project. 
 - **`ecContribution`** (`float`): Amount of funding received by the organization for this project.
 - **`country`** (`string`): Organization's main country location.
@@ -75,7 +77,7 @@ Each row represents an organization's involvement in a project. The organization
 - **`organizationUrl`** (`string`): URL of organization.
 - **`vatNumber`** (`string`): Tax number of organization.
 
-#### Reports (H2020, FP7)
+#### CORDIS Reports H2020 FP7
 
 Progress reports for CORDIS projects. Each progress report 
 
@@ -83,7 +85,22 @@ Progress reports for CORDIS projects. Each progress report
 
 `datasets.cordis.fp7_reports()`
 
-
+**`rcn`** (`int`): Record number of report.
+**`language`** (`string`): Language report has been written in.
+**`title`** (`string`): Title of report.
+**`teaser`** (`string`): Truncated script of report.
+**`summary`** (`string`): Summary of project.
+**`workPerformed`** (`string`): Description of work performed.
+**`finalResults`** (`string`): Description of final project results.
+**`article`** (`string`): Text of article submitted as a report (if present, then `teaser`, `summary`, `workPerformed` and `finalResults` are null.
+**`lastUpdateDate`**: Date that report was last updated.
+**`country`** (`string`): Country from which report was submitted.
+**`projectID`** (`int`): Project ID (corresponds to `id` in the Projects table).
+**`projectAcronym`** (`string`): Project name abbreviation (corresponds to `acronym` in the CORDIS Projects table).
+**`programme`** (`string`): Code for the funding sub-programme.
+**`topics`** (`string`): Topic of the funding call.
+**`relatedFile`** (`string`): URL to accompanying file (e.g. an image). 
+**`url`** (`string`): (`string`): URL to the original report on CORDIS.
 
 ## Gateway to Research
 
