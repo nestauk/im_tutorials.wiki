@@ -5,7 +5,7 @@ This page contains information on the datasets available for Innovation Mapping 
 
 # Data Sources
 - [arXiv](#arXiv)
-  - [arXiv Papers](#arXiv Papers)
+  - [arXiv Papers](#arXiv-Papers)
 - [CORDIS](#CORDIS)
   - [CORDIS Projects H2020 FP7 FP6](CORDIS-Projects-H2020-FP7-FP6)
   - [CORDIS Organizations H2020, FP7, FP6](#CORDIS-Organizations-H2020-FP7-FP6)
@@ -23,7 +23,7 @@ This page contains information on the datasets available for Innovation Mapping 
 
 A dataset of papers from arXiv including the abstract and some metadata.
 
-```
+```python
 from im_tutorials.data.datasets import arxiv_papers
 arxiv_papers_df = arxiv_papers()
 ```
@@ -42,7 +42,8 @@ arxiv_papers_df = arxiv_papers()
 CORDIS is the European Commission's repository that contains information on research and innovation projects funded by the EU.
 
 ### CORDIS Projects H2020 FP7 FP6
-```
+
+```python
 from im_tutorials.data import cordis
 
 h2020_projects_df = cordis.h2020_projects()
@@ -79,7 +80,7 @@ fp6_projects_df = cordis.fp6_projects()
 
 Each row represents an organization's involvement in a project. The organization's details are accompanied by a project ID and other information, such as the share of funding they received for that project.
 
-```
+```python
 from im_tutorials.data import cordis
 
 h2020_organizations_df = cordis.h2020_organizations()
@@ -108,7 +109,7 @@ fp6_organizations_df = cordis.fp6_organizations()
 
 Progress reports for CORDIS projects. Each progress report 
 
-```
+```python
 from im_tutorials.data import cordis
 
 h2020_reports_df = cordis.h2020_reports()
@@ -116,22 +117,22 @@ fp7_reports_df = cordis.fp7_reports()
 fp6_reports_df = cordis.fp6_reports()
 ```
 
-**`rcn`** (`int`): Record number of report.
-**`language`** (`string`): Language report has been written in.
-**`title`** (`string`): Title of report.
-**`teaser`** (`string`): Truncated script of report.
-**`summary`** (`string`): Summary of project.
-**`workPerformed`** (`string`): Description of work performed.
-**`finalResults`** (`string`): Description of final project results.
-**`article`** (`string`): Text of article submitted as a report (if present, then `teaser`, `summary`, `workPerformed` and `finalResults` are null.
-**`lastUpdateDate`**: Date that report was last updated.
-**`country`** (`string`): Country from which report was submitted.
-**`projectID`** (`int`): Project ID (corresponds to `id` in the Projects table).
-**`projectAcronym`** (`string`): Project name abbreviation (corresponds to `acronym` in the CORDIS Projects table).
-**`programme`** (`string`): Code for the funding sub-programme.
-**`topics`** (`string`): Topic of the funding call.
-**`relatedFile`** (`string`): URL to accompanying file (e.g. an image). 
-**`url`** (`string`): (`string`): URL to the original report on CORDIS.
+- **`rcn`** (`int`): Record number of report.
+- **`language`** (`string`): Language report has been written in.
+- **`title`** (`string`): Title of report.
+- **`teaser`** (`string`): Truncated script of report.
+- **`summary`** (`string`): Summary of project.
+- **`workPerformed`** (`string`): Description of work performed.
+- **`finalResults`** (`string`): Description of final project results.
+- **`article`** (`string`): Text of article submitted as a report (if present, then `teaser`, `summary`, `workPerformed` and `finalResults` are null.
+- **`lastUpdateDate`**: Date that report was last updated.
+- **`country`** (`string`): Country from which report was submitted.
+- **`projectID`** (`int`): Project ID (corresponds to `id` in the Projects table).
+- **`projectAcronym`** (`string`): Project name abbreviation (corresponds to `acronym` in the CORDIS Projects table).
+- **`programme`** (`string`): Code for the funding sub-programme.
+- **`topics`** (`string`): Topic of the funding call.
+- **`relatedFile`** (`string`): URL to accompanying file (e.g. an image). 
+- **`url`** (`string`): (`string`): URL to the original report on CORDIS.
 
 ## Gateway to Research
 
@@ -139,7 +140,7 @@ GtR is a database of all research projects funded by UK research councils.
 
 ### GtR Projects
 
-```
+```python
 from im_tutorials.data.datasets import gateway_to_research_projects
 
 gtr_projects_df = gateway_to_research_projects()
@@ -160,7 +161,7 @@ Some datasets with general geographic information.
 
 ### Country Basic Info
 
-```
+```python
 from im_tutorials.data import gis
 
 country_df = gis.country_basic_info()
@@ -202,7 +203,7 @@ Data from [meetup.com](https://meetup.com).
 
 ### Meetup Groups
 
-```
+```python
 from im_tutorials.data import meetup
 
 meetup_groups_df = meetup.meetups()
