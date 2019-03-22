@@ -114,7 +114,6 @@ from im_tutorials.data import cordis
 
 h2020_reports_df = cordis.h2020_reports()
 fp7_reports_df = cordis.fp7_reports()
-fp6_reports_df = cordis.fp6_reports()
 ```
 
 - **`rcn`** (`int`): Record number of report.
