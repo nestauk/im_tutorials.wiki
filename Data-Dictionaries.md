@@ -6,6 +6,7 @@ This page contains information on the datasets available for Innovation Mapping 
 # Data Sources
 
 - [CORDIS](#CORDIS)
+ - [CORDIS Organizations (H2020, FP7, FP6)](#CORDIS-Organizations-(H2020,-FP7,-FP6))
 - [Gateway to Research](#Gateway-to-research)
 - [GIS](#GIS)
 - [Meetup](#Meetup)
@@ -47,7 +48,9 @@ CORDIS is the European Commission's repository that contains information on rese
 - **`organizations`** (`list of str`): All organisations involved in the project (coordindator + participants).
 - **`countries`** (`list of str`): Countries of all organisations.
 
-#### Organizations (H2020, FP7, FP6)
+#### CORDIS Organizations (H2020, FP7, FP6)
+
+Each row represents an organization's involvement in a project. The organization's details are accompanied by a project ID and other information, such as the share of funding they received for that project.
 
 `datasets.cordis.h2020_organizations()`
 
@@ -55,28 +58,32 @@ CORDIS is the European Commission's repository that contains information on rese
 
 `datasets.cordis.fp6_organizations()`
 
+**`projectRcn`** (`int`): Project record number (corresponds to `rcn` in the CORDIS Projects table).
+**`projectID`** (`int`): Project ID (corresponds to `id` in the Projects table).
+**`projectAcronym`** (`string`): Project name abbreviation (corresponds to `acronym` in the CORDIS Projects table).
+**`role`** (`string`): Whether the org was a participant or coordinator.
+**`id`** (`int`): Organization's unique ID.
+**`name`** (`string`): Organization's name.
+**`shortName (`string`): Abbreviated name of organization.
+**`activityType (`string`): Activity type code (corresponds to `activityType` in the CORDIS Activity Type reference table). 
+**`endOfParticipation`** (`datetime`): Date of organization's last day of involvement on the project. 
+**`ecContribution`** (`float`): Amount of funding received by the organization for this project.
+**`country`** (`string`): Organization's main country location.
+**`street`** (`string`): Organization's main street address.
+**`city`** (`string`): Organization's main city location.
+**`postCode`** (`string`): Organization's main post code.
+**`organizationUrl`** (`string`): URL of organization.
+**`vatNumber`** (`string`): Tax number of organization.
+
 #### Reports (H2020, FP7)
+
+Progress reports for CORDIS projects. Each progress report 
 
 `datasets.cordis.h2020_reports()`
 
 `datasets.cordis.fp7_reports()`
 
-**`projectRcn`**
-**`projectID`**
-**`projectAcronym`**
-**`role`** (`string`): Whether the org was a participant or coordinator.
-**`id`** (`int`): Organization unique ID.
-**`name`**
-**`shortName
-**`activityType
-**`endOfParticipation
-**`ecContribution
-**`country
-**`street
-**`city
-**`postCode
-**`organizationUrl
-**`vatNumber
+
 
 ## Gateway to Research
 
