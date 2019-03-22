@@ -1,29 +1,54 @@
 This page contains information on the datasets available for Innovation Mapping tutorials. Each dataset is accompanied by a:
 - short description
-- breakdown of the data fields
 - code snippet to load the dataset
+- breakdown of the data fields
 
 # Data Sources
-
+- [arXiv](#arXiv)
+  - [arXiv Papers](#arXiv Papers)
 - [CORDIS](#CORDIS)
   - [CORDIS Projects H2020 FP7 FP6](CORDIS-Projects-H2020-FP7-FP6)
   - [CORDIS Organizations H2020, FP7, FP6](#CORDIS-Organizations-H2020-FP7-FP6)
   - [CORDIS Reports H2020 FP7](#CORDIS-Reports-H2020-FP7)
 - [Gateway to Research](#Gateway-to-research)
+   [Gateway to Research Projects](#GtR-Projects)
 - [GIS](#GIS)
+  - [Country Basic Info](#Country-Basic-Info)
 - [Meetup](#Meetup)
+  - [Meetup Groups](#Meetup-Groups)
+
+## arXiv
+
+### arXiv Papers
+
+A dataset of papers from arXiv including the abstract and some metadata.
+
+```
+from im_tutorials.data.datasets import arxiv_papers
+arxiv_papers_df = arxiv_papers()
+```
+
+- **`id`**
+- **`title`**
+- **`authors`**
+- **`doi`**
+- **`created`**
+- **`abstract`**
+- **`category_ids`**
+- **`year_created`**
 
 ## CORDIS
 
 CORDIS is the European Commission's repository that contains information on research and innovation projects funded by the EU.
 
-#### CORDIS Projects H2020 FP7 FP6
+### CORDIS Projects H2020 FP7 FP6
+```
+from im_tutorials.data import cordis
 
-`datasets.cordis.h2020_projects()`
-
-`datasets.cordis.fp7_projects()`
-
-`datasets.cordis.fp6_projects()`
+h2020_projects_df = cordis.h2020_projects()
+fp7_projects_df = cordis.fp7_projects()
+fp6_projects_df = cordis.fp6_projects()
+```
 
 - **`rcn`** (`int`): CORDIS record number.
 - **`id`** (`int`): Project ID.
@@ -50,15 +75,17 @@ CORDIS is the European Commission's repository that contains information on rese
 - **`organizations`** (`list of str`): All organisations involved in the project (coordindator + participants).
 - **`countries`** (`list of str`): Countries of all organisations.
 
-#### CORDIS Organizations H2020 FP7 FP6
+### CORDIS Organizations H2020 FP7 FP6
 
 Each row represents an organization's involvement in a project. The organization's details are accompanied by a project ID and other information, such as the share of funding they received for that project.
 
-`datasets.cordis.h2020_organizations()`
+```
+from im_tutorials.data import cordis
 
-`datasets.cordis.fp7_organizations()`
-
-`datasets.cordis.fp6_organizations()`
+h2020_organizations_df = cordis.h2020_organizations()
+fp7_organizations_df = cordis.fp7_organizations()
+fp6_organizations_df = cordis.fp6_organizations()
+```
 
 - **`projectRcn`** (`int`): Project record number (corresponds to `rcn` in the CORDIS Projects table).
 - **`projectID`** (`int`): Project ID (corresponds to `id` in the Projects table).
@@ -77,13 +104,17 @@ Each row represents an organization's involvement in a project. The organization
 - **`organizationUrl`** (`string`): URL of organization.
 - **`vatNumber`** (`string`): Tax number of organization.
 
-#### CORDIS Reports H2020 FP7
+### CORDIS Reports H2020 FP7
 
 Progress reports for CORDIS projects. Each progress report 
 
-`datasets.cordis.h2020_reports()`
+```
+from im_tutorials.data import cordis
 
-`datasets.cordis.fp7_reports()`
+h2020_reports_df = cordis.h2020_reports()
+fp7_reports_df = cordis.fp7_reports()
+fp6_reports_df = cordis.fp6_reports()
+```
 
 **`rcn`** (`int`): Record number of report.
 **`language`** (`string`): Language report has been written in.
@@ -106,9 +137,13 @@ Progress reports for CORDIS projects. Each progress report
 
 GtR is a database of all research projects funded by UK research councils.
 
-### Projects
+### GtR Projects
 
-`datasets.gateway_to_research_projects()`
+```
+from im_tutorials.data.datasets import gateway_to_research_projects
+
+gtr_projects_df = gateway_to_research_projects()
+```
 
 This dataset contains basic information about the content, year and funder of a project in Gateway to Research.
 
@@ -121,8 +156,80 @@ This dataset contains basic information about the content, year and funder of a 
 
 ## GIS
 
-### Countries Basic Information
+Some datasets with general geographic information.
+
+### Country Basic Info
+
+```
+from im_tutorials.data import gis
+
+country_df = gis.country_basic_info()
+```
+
+A table of basic information about countries.
+
+- **`alpha2Code`** (`string`):
+- **`alpha3Code`** (`string`):
+- **`altSpellings`** (`list of string`):
+- **`area`** (`float`):
+- **`borders`** (`list of string`):
+- **`callingCodes`** (`list of int`):
+- **`capital`** (`string`):
+- **`cioc`** (`string`):
+- **`currencies`** (`list of dict`):
+- **`demonym`** (`string`):
+- **`flag`** (`string`):
+- **`gini`** (`float`):
+- **`languages`** (`list of dict`):
+- **`latlng`** (`list of float`):
+- **`name`** (`string`):
+- **`nativeName`** (`string`):
+- **`numericCode`** (`int`):
+- **`population`** (`int`):
+- **`region`** (`string`):
+- **`regionalBlocs`** (`list of dict`):
+- **`subregion`** (`string`):
+- **`timezones`** (`list of string`):
+- **`topLevelDomain`** (`list of string`):
+- **`translations`** (`list of dict`):
+- **`lat`** (`float`):
+- **`lng`** (`float`):
+- **`continent`** (`string`):
 
 ## Meetup
 
+Data from [meetup.com](https://meetup.com).
+
 ### Meetup Groups
+
+```
+from im_tutorials.data import meetup
+
+meetup_groups_df = meetup.meetups()
+```
+
+- **`category`** (`int`):
+- **`category_id`** (`int`)
+- **`category_name`** (`string`):
+- **`category_shortname`** (`string`):
+- **`city`** (`string`):
+- **`country`** (`string`):
+- **`country_code`** (`string`):
+- **`country_name`** (`string`):
+- **`created`** (`int`):
+- **`created_at`**
+- **`db`** (`string`):
+- **`description`** (`string`):
+- **`group_name`** (`string`):
+- **`id`** (`list of int`:)
+- **`lang`** (`string`):
+- **`lat`** (`float`):
+- **`lon`** (`float`):
+- **`members`** (`int`):
+- **`name`** (`string`):
+- **`timestamp`** (`datetime`):
+- **`topics`** (`list of dict`):
+- **`urlkey`** (`string`:)
+- **`urlname`** (`string`):
+- **`year`** (`int`):
+- **`topic_names`** (`list of string`):
