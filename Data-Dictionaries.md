@@ -24,7 +24,7 @@ This page contains information on the datasets available for Innovation Mapping 
 A dataset of papers from arXiv including the abstract and some metadata.
 
 ```python
-from im_tutorials.data.datasets import arxiv_papers
+from im_tutorials.data.arxiv import arxiv_papers
 arxiv_papers_df = arxiv_papers()
 ```
 
@@ -140,7 +140,7 @@ GtR is a database of all research projects funded by UK research councils.
 ### GtR Projects
 
 ```python
-from im_tutorials.data.datasets import gateway_to_research_projects
+from im_tutorials.data.gtr import gateway_to_research_projects
 
 gtr_projects_df = gateway_to_research_projects()
 ```
