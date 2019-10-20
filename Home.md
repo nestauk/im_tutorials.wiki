@@ -25,7 +25,7 @@ from im_tutorials.data.gtr import gtr_table
 gtr_projects_df = gtr_table('projects')
 ```
 
-More information on the datasets available and how to access them can be found in the [data dictionaries](im_tutorials/data/).
+More information on the datasets available and how to access them can be found in the [data dictionaries](https://github.com/nestauk/im_tutorials/data/).
 
 ## Partners
 
